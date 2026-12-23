@@ -1,4 +1,4 @@
-# Crow5 目标模式驱动 Blender 做 3D 建模 - 抖音（逐字稿：BLOCKED）
+# Crow5 目标模式驱动 Blender 做 3D 建模 - 抖音
 
 **BLOCKED：无 ASR，本条不写口播逐字稿。**
 
